@@ -1,4 +1,4 @@
-# top-webpack-boilerplate
+# TOP-hashmap
 webpack boilerplate with webpack-merge from The odin project
 
 For ESLint - refer to eslint get started quick config - npm init @eslint/config@latest
